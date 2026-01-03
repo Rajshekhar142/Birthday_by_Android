@@ -1,0 +1,32 @@
+# Built artifacts
+bin/
+gen/
+out/
+build/
+.gradle/
+app/build/
+
+# Kotlin/Android Studio specifics
+.idea/
+*.iml
+.DS_Store
+capture/
+memory_settings.json
+
+# Local configuration (VERY IMPORTANT: Never upload your local paths/keys)
+local.properties
+.navigation/
+
+# Keystore files (Security risk)
+*.jks
+*.keystore
+
+# Google Services (if you add Firebase later)
+# google-services.json
+
+# Log files
+*.log
+
+# Android Studio internal
+.cxx/
+.externalNativeBuild/
